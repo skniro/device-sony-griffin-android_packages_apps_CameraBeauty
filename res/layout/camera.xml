@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/camera_app_root" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/preview_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.arcsoft.camera.ui.FocusOverlay android:id="@id/focus_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.arcsoft.camera.ui.PreviewOverlay android:id="@id/preview_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.arcsoft.camera.ui.FaceView android:id="@id/face_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.arcsoft.camera.ui.GridLines android:layout_gravity="center_horizontal" android:id="@id/grid_lines" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/capture_process_bar" android:visibility="gone" android:layout_width="57.0dip" android:layout_height="57.0dip" android:indeterminateTint="@android:color/white" />
+    <RelativeLayout android:id="@id/review_layout" android:background="@drawable/cam_beauty_portrait_autoreview_bg_icn" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/review_image" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/module_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include layout="@layout/bottom_bar_contents" />
+    <include layout="@layout/top_bar_contents" />
+</FrameLayout>

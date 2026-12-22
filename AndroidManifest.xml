@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.sonymobile.addoncamera.portraitselfie" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="false"/>
+    <permission android:name="com.sonymobile.addoncamera.portraitselfie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.sonymobile.addoncamera.portraitselfie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:icon="@drawable/app_icon" android:label="@string/cam_beauty_portrait_application_name_txt" android:largeHeap="true" android:name="com.arcsoft.camera.app.CameraApp" android:restoreAnyVersion="true" android:supportsRtl="true">
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:label="@string/cam_beauty_portrait_application_name_txt" android:launchMode="singleTop" android:name="com.arcsoft.camera.CameraActivity" android:screenOrientation="portrait" android:theme="@style/noActionBar.FullScreenEx" android:windowSoftInputMode="stateAlwaysHidden|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="com.android.keyguard.layout" android:resource="@layout/keyguard_widget"/>
+            <meta-data android:name="com.sonymobile.individual.sidetouch" android:value="true"/>
+        </activity>
+        <activity-alias android:label="@string/video_camera_label" android:name="com.arcsoft.camera.VideoCamera" android:targetActivity="com.arcsoft.camera.CameraActivity"/>
+        <activity-alias android:exported="true" android:label="@string/cam_beauty_portrait_application_name_txt" android:name="com.arcsoft.camera.CameraLauncher" android:targetActivity="com.arcsoft.camera.CameraActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:label="@string/cam_beauty_portrait_application_name_txt" android:name="com.arcsoft.camera.PermissionActivity" android:screenOrientation="portrait" android:theme="@style/noActionBar.FullScreenEx">
+            <meta-data android:name="com.sonymobile.individual.sidetouch" android:value="true"/>
+        </activity>
+        <activity android:name="com.arcsoft.camera.WizardActivity" android:screenOrientation="portrait" android:theme="@style/NotitleBaLightNavBarTheme">
+            <meta-data android:name="com.sonymobile.individual.sidetouch" android:value="true"/>
+        </activity>
+        <provider android:authorities="com.sonymobile.addoncamera.beautyportrait.provider" android:enabled="true" android:exported="true" android:name="com.arcsoft.camera.contentprovider.UsageDataProvider" android:permission="com.sonymobile.permission.CAMERA_ADDON_LOG"/>
+        <provider android:authorities="com.sonymobile.addoncamera.portraitselfie.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+    </application>
+</manifest>

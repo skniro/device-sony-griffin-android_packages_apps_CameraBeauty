@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="setting_item_height">94.0dip</dimen>
+    <dimen name="setting_item_icon_margin_top">26.0dip</dimen>
+    <dimen name="setting_item_title_margin_top">4.0dip</dimen>
+    <dimen name="setting_item_width">134.0dip</dimen>
+    <dimen name="setting_separator_margin_x_1">134.0dip</dimen>
+    <dimen name="setting_separator_margin_x_2">269.0dip</dimen>
+    <dimen name="setting_view_height">284.0dip</dimen>
+    <dimen name="setting_view_margin_top">0.0dip</dimen>
+    <dimen name="setting_view_width">404.0dip</dimen>
+    <dimen name="shotmode_first_row_margin_top">55.0dip</dimen>
+    <dimen name="shotmode_item_height">155.0dip</dimen>
+    <dimen name="shotmode_item_width">140.0dip</dimen>
+    <dimen name="topbar_margin_x">8.0dip</dimen>
+    <dimen name="topbar_margin_y">16.0dip</dimen>
+</resources>

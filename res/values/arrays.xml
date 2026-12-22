@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="camcorder_modes">
+        <item>@integer/camera_mode_video_normal</item>
+    </integer-array>
+    <string-array name="pref_camera_anti_flicker_values">
+        <item>off</item>
+        <item>50hz</item>
+        <item>60hz</item>
+        <item>auto</item>
+    </string-array>
+    <string-array name="pref_camera_brightness_values">
+        <item>low</item>
+        <item>middle</item>
+        <item>normal</item>
+        <item>high</item>
+    </string-array>
+    <string-array name="pref_camera_burst_count_values">
+        <item>3</item>
+        <item>5</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="pref_camera_color_effect_values">
+        <item>none</item>
+        <item>mono</item>
+        <item>brown</item>
+        <item>sepia</item>
+        <item>negative</item>
+        <item>water_blue</item>
+        <item>blackboard</item>
+        <item>whiteboard</item>
+    </string-array>
+    <string-array name="pref_camera_contrast_values">
+        <item>low</item>
+        <item>soft</item>
+        <item>middle</item>
+        <item>normal</item>
+        <item>high</item>
+        <item>hard</item>
+    </string-array>
+    <string-array name="pref_camera_flashmode_entryvalues">
+        <item>off</item>
+        <item>auto</item>
+        <item>on</item>
+    </string-array>
+    <string-array name="pref_camera_focusmode_default_array">
+        <item>continuous-picture</item>
+        <item>auto</item>
+    </string-array>
+    <string-array name="pref_camera_hue_labels">
+        <item>@string/pref_camera_hue_label_low</item>
+        <item>@string/pref_camera_hue_label_middle</item>
+        <item>@string/pref_camera_hue_label_normal</item>
+        <item>@string/pref_camera_hue_label_high</item>
+    </string-array>
+    <string-array name="pref_camera_hue_values">
+        <item>low</item>
+        <item>middle</item>
+        <item>normal</item>
+        <item>high</item>
+    </string-array>
+    <string-array name="pref_camera_iso_values">
+        <item>auto</item>
+        <item>100</item>
+        <item>200</item>
+        <item>400</item>
+        <item>800</item>
+        <item>1600</item>
+        <item>3200</item>
+        <item>6400</item>
+    </string-array>
+    <string-array name="pref_camera_preview_ratio_labels">
+        <item>@string/pref_camera_preview_ratio_label_4_3</item>
+        <item>@string/pref_camera_preview_ratio_label_16_9</item>
+    </string-array>
+    <string-array name="pref_camera_preview_ratio_values">
+        <item>4:3</item>
+        <item>16:9</item>
+    </string-array>
+    <string-array name="pref_camera_saturation_values">
+        <item>low</item>
+        <item>middle</item>
+        <item>normal</item>
+        <item>high</item>
+    </string-array>
+    <string-array name="pref_camera_scenemode_labels">
+        <item>@string/pref_camera_scene_mode_label_auto</item>
+        <item>@string/pref_camera_scene_mode_label_action</item>
+        <item>@string/pref_camera_scene_mode_label_barcode</item>
+        <item>@string/pref_camera_scene_mode_label_beach</item>
+        <item>@string/pref_camera_scene_mode_label_candlelight</item>
+        <item>@string/pref_camera_scene_mode_label_fireworks</item>
+        <item>@string/pref_camera_scene_mode_label_landscape</item>
+        <item>@string/pref_camera_scene_mode_label_night</item>
+        <item>@string/pref_camera_scene_mode_label_night_portrait</item>
+        <item>@string/pref_camera_scene_mode_label_party</item>
+        <item>@string/pref_camera_scene_mode_label_portrait</item>
+        <item>@string/pref_camera_scene_mode_label_snow</item>
+        <item>@string/pref_camera_scene_mode_label_sports</item>
+        <item>@string/pref_camera_scene_mode_label_steadyphoto</item>
+        <item>@string/pref_camera_scene_mode_label_sunset</item>
+        <item>@string/pref_camera_scene_mode_label_theatre</item>
+        <item>@string/pref_camera_scene_mode_label_anti_shaking</item>
+    </string-array>
+    <string-array name="pref_camera_scenemode_values">
+        <item>auto</item>
+        <item>action</item>
+        <item>barcode</item>
+        <item>beach</item>
+        <item>candlelight</item>
+        <item>fireworks</item>
+        <item>landscape</item>
+        <item>night</item>
+        <item>night_portrait</item>
+        <item>party</item>
+        <item>portrait</item>
+        <item>snow</item>
+        <item>sports</item>
+        <item>steadyphoto</item>
+        <item>sunset</item>
+        <item>theatre</item>
+        <item>antishaking</item>
+    </string-array>
+    <string-array name="pref_camera_sharpness_values">
+        <item>low</item>
+        <item>soft</item>
+        <item>middle</item>
+        <item>normal</item>
+        <item>high</item>
+        <item>hard</item>
+    </string-array>
+    <string-array name="pref_video_quality_values">
+        <item>8</item>
+        <item>6</item>
+        <item>5</item>
+        <item>4</item>
+        <item>3</item>
+        <item>7</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="pref_video_record_timer_labels">
+        <item>@string/pref_video_record_timer_label_off</item>
+        <item>@string/pref_video_record_timer_label_2x</item>
+        <item>@string/pref_video_record_timer_label_4x</item>
+        <item>@string/pref_video_record_timer_label_8x</item>
+        <item>@string/pref_video_record_timer_label_16x</item>
+        <item>@string/pref_video_record_timer_label_32x</item>
+    </string-array>
+    <string-array name="pref_video_record_timer_values">
+        <item>0</item>
+        <item>66</item>
+        <item>133</item>
+        <item>267</item>
+        <item>533</item>
+        <item>1066</item>
+    </string-array>
+    <string-array name="pref_video_recording_audio_labels">
+        <item>@string/pref_video_recording_audio_label_standard</item>
+        <item>@string/pref_video_recording_audio_label_meeting</item>
+        <item>@string/pref_video_recording_audio_label_off</item>
+    </string-array>
+    <string-array name="pref_video_recording_audio_values">
+        <item>standard</item>
+        <item>meeting</item>
+        <item>off</item>
+    </string-array>
+    <string-array name="pref_volume_key_values">
+        <item>Capture</item>
+        <item>Zoom</item>
+        <item>Volume</item>
+    </string-array>
+    <string-array name="pref_white_balance_values">
+        <item>auto</item>
+        <item>daylight</item>
+        <item>fluorescent</item>
+        <item>incandescent</item>
+        <item>shade</item>
+        <item>twilight</item>
+        <item>cloudy</item>
+        <item>warm</item>
+    </string-array>
+    <array name="setting_listview_resolution_icon_res_np1_series">
+        <item>@drawable/cam_core_aspect_ratio_shortcut_4x3_icn</item>
+        <item>@drawable/cam_core_aspect_ratio_shortcut_16x9_icn</item>
+        <item>@drawable/cam_core_aspect_ratio_shortcut_1x1_icn</item>
+        <item>@drawable/cam_core_aspect_ratio_shortcut_21x9_icn</item>
+    </array>
+    <array name="setting_listview_resolution_icon_res_pf43_series">
+        <item>@drawable/cam_core_aspect_ratio_shortcut_4x3_icn</item>
+        <item>@drawable/cam_core_aspect_ratio_shortcut_16x9_icn</item>
+        <item>@drawable/cam_core_aspect_ratio_shortcut_1x1_icn</item>
+    </array>
+    <string-array name="setting_listview_resolution_texts_np1_series">
+        <item>@string/resolution_4x3</item>
+        <item>@string/resolution_16x9</item>
+        <item>@string/resolution_1x1</item>
+        <item>@string/resolution_21x9</item>
+    </string-array>
+    <string-array name="setting_listview_resolution_texts_pf43_series">
+        <item>@string/resolution_4x3</item>
+        <item>@string/resolution_16x9</item>
+        <item>@string/resolution_1x1</item>
+    </string-array>
+    <string-array name="setting_listview_switch_texts">
+        <item>@string/cam_beauty_portrait_settings_on_txt</item>
+        <item>@string/cam_beauty_portrait_settings_off_txt</item>
+    </string-array>
+    <string-array name="setting_listview_switch_values">
+        <item>@string/apply_setting_on</item>
+        <item>@string/apply_setting_off</item>
+    </string-array>
+    <array name="setting_listview_timer_icon_res">
+        <item>@drawable/cam_beauty_portrait_selftimer_10sec_icon</item>
+        <item>@drawable/cam_beauty_portrait_selftimer_3sec_icon</item>
+        <item>@drawable/cam_beauty_portrait_selftimer_off</item>
+    </array>
+    <string-array name="setting_listview_timer_text_res">
+        <item>@string/cam_beauty_portrait_selftimer_10_txt</item>
+        <item>@string/cam_beauty_portrait_selftimer_3_txt</item>
+        <item>@string/cam_beauty_portrait_settings_off_txt</item>
+    </string-array>
+    <integer-array name="timer_values">
+        <item>@integer/timer_10s</item>
+        <item>@integer/timer_3s</item>
+        <item>@integer/timer_off</item>
+    </integer-array>
+</resources>

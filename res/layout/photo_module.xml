@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.arcsoft.camera.ui.CountDownView android:id="@id/count_down_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textStyle="normal" android:textColor="#ffffffff" android:gravity="center" android:id="@id/count_down_hint_txt" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="56.0dip" android:maxWidth="328.0dip" android:text="@string/cam_beauty_portrait_self_timer_hint_countdown_txt" android:maxLines="1" android:lineSpacingMultiplier="1.2" android:fontFamily="sans-serif-medium" android:textAlignment="center" style="@style/CoreOnScreenTextDropShadowSelftimerHint" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/count_down_circle_view" android:visibility="visible" android:layout_width="120.0dip" android:layout_height="120.0dip" android:layout_marginTop="56.0dip" android:layout_centerHorizontal="true">
+            <com.arcsoft.camera.ui.CountDownCircleView android:layout_gravity="center" android:id="@id/selftimer_countdown_circle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:layout_gravity="center" android:id="@id/remaining_seconds" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </com.arcsoft.camera.ui.CountDownView>
+</FrameLayout>

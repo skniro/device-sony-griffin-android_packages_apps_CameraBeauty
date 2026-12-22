@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/setting_listview_layout" android:background="@color/setting_item_background" android:layout_width="@dimen/setting_listview_width" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/setting_text_size" android:textColor="@color/setting_item_small_text_normal_color" android:gravity="center_vertical" android:id="@id/setting_listview_title" android:layout_width="wrap_content" android:layout_height="@dimen/setting_listview_item_height" android:layout_marginStart="16.0dip" />
+    <ListView android:id="@id/setting_listview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/cam_beauty_portrait_dialog_separator_icn" android:dividerHeight="@dimen/setting_listview_divide_width" android:layout_below="@id/setting_listview_title" android:headerDividersEnabled="false" />
+</RelativeLayout>

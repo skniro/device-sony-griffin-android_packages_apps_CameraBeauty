@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.arcsoft.camera.ui.TopBar android:orientation="horizontal" android:id="@id/top_bar" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/timer_layout" android:background="@drawable/btn_cam_button_bg" android:layout_width="48.0dip" android:layout_height="48.0dip">
+        <ImageView android:id="@id/btn_timer" android:visibility="visible" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/cam_beauty_portrait_selftimer_off" android:layout_centerInParent="true" android:contentDescription="@string/cam_beauty_portrait_selftimer_txt" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/resolution_layout" android:background="@drawable/btn_cam_button_bg" android:layout_width="48.0dip" android:layout_height="48.0dip">
+        <ImageView android:id="@id/btn_resolution" android:visibility="visible" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/cam_core_aspect_ratio_shortcut_4x3_icn" android:layout_centerInParent="true" android:contentDescription="@string/cam_beauty_portrait_resolution_txt" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/touch_capture_layout" android:background="@drawable/btn_cam_button_bg" android:layout_width="48.0dip" android:layout_height="48.0dip">
+        <ImageView android:id="@id/btn_touch_capture" android:visibility="visible" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/cam_beauty_portrait_touch_capture_off" android:layout_centerInParent="true" android:contentDescription="@string/cam_beauty_portrait_touch_capture_txt" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/mirror_layout" android:background="@drawable/btn_cam_button_bg" android:layout_width="48.0dip" android:layout_height="48.0dip">
+        <ImageView android:id="@id/btn_mirror" android:visibility="visible" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/cam_beauty_portrait_mirror_off" android:layout_centerInParent="true" android:contentDescription="@string/cam_beauty_portrait_mirror_txt" />
+    </RelativeLayout>
+    <ImageView android:id="@id/btn_setting" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/btn_preview_setting" />
+    <ImageView android:id="@id/btn_switch_camera" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/btn_preview_switch_camera" android:layout_marginEnd="-7.0dip" />
+</com.arcsoft.camera.ui.TopBar>

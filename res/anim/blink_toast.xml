@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200" android:drawable="@drawable/preivew_blink_toast_1" />
+    <item android:duration="200" android:drawable="@drawable/preivew_blink_toast_2" />
+    <item android:duration="200" android:drawable="@drawable/preivew_blink_toast_3" />
+    <item android:duration="200" android:drawable="@drawable/preivew_blink_toast_4" />
+    <item android:duration="200" android:drawable="@drawable/preivew_blink_toast_5" />
+</animation-list>

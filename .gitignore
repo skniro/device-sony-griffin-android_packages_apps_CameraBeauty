@@ -1,0 +1,9 @@
+build/
+dist/
+original/
+lib/
+*.apk
+*.idsig
+*.keystore
+*.dex
+resources.zip

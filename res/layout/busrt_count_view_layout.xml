@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.arcsoft.camera.ui.BurstCountView android:id="@id/burstcount_view" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/burst_count_text_size" android:textColor="@color/burst_count_text_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/burstcount_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" style="@style/down_radius1_black_style" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/burstcount_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/burst_count_view_item_top_margin" android:layout_below="@id/burstcount_text" android:layout_centerHorizontal="true" />
+</com.arcsoft.camera.ui.BurstCountView>

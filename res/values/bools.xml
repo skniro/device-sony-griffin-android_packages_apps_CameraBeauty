@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="abc_config_actionMenuItemAllCaps">true</bool>
+    <bool name="def_cs_compare_view">false</bool>
+    <bool name="def_cs_debug_mode">false</bool>
+    <bool name="def_cs_dump_yuv">false</bool>
+    <bool name="def_cs_kpi_log">false</bool>
+    <bool name="def_pmk_preview_mode">false</bool>
+    <bool name="mtrl_btn_textappearance_all_caps">true</bool>
+</resources>

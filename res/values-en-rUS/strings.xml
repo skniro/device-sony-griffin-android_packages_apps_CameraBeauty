@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cam_beauty_portrait_dialog_battery_level_low_recording_txt">Recording stopped due to low battery. Charge your device and try again.</string>
+    <string name="cam_beauty_portrait_max_recording_time_save_failed_txt">Recording stopped due to maximum recording time limitation</string>
+    <string name="cam_beauty_portrait_runtime_permission_rationale_location_txt">To retrieve location</string>
+    <string name="cam_beauty_portrait_runtime_permission_rationale_microphone_txt">To record sound</string>
+    <string name="cam_beauty_portrait_sw_license_txt">Software Licenses</string>
+    <string name="cam_beauty_portrait_wide_front_switch_txt">Double tap to switch to wide angle mode</string>
+</resources>

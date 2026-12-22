@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|top" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/btn_zoom_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_zoom_in" android:contentDescription="@string/accessibility_indicator_icon" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/indicator_zoom_seekbar_margin">
+        <com.arcsoft.camera.ui.indicator.AnimationProgressBarView android:id="@id/zoom_animation_progressbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <com.arcsoft.camera.ui.indicator.VerticalSeekBar android:scrollbarStyle="insideOverlay" android:id="@id/zoom_seekbar" android:layout_width="wrap_content" android:layout_height="@dimen/indicator_progress_seekbar_width" android:maxHeight="@dimen/indicator_progress_seekbar_height" android:max="100" android:progress="100" android:secondaryProgress="0" android:progressDrawable="@android:color/transparent" android:minHeight="@dimen/indicator_progress_seekbar_height" android:thumb="@drawable/seekbar_thumb" android:thumbOffset="@dimen/indicator_progress_seekbar_padding" android:layout_centerInParent="true" android:paddingStart="@dimen/indicator_progress_seekbar_padding" android:paddingEnd="@dimen/indicator_progress_seekbar_padding" />
+    </RelativeLayout>
+    <ImageView android:id="@id/btn_zoom_out" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/indicator_zoom_seekbar_margin" android:src="@drawable/ic_zoom_out" android:contentDescription="@string/accessibility_indicator_icon" />
+</LinearLayout>

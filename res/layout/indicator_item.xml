@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.arcsoft.camera.ui.indicator.IndicatorItem android:layout_width="40.0dip" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/indicator_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:contentDescription="@string/accessibility_indicator_icon" />
+    <TextView android:textSize="@dimen/indicator_item_text_size" android:textColor="@drawable/indicator_text_color" android:gravity="center" android:id="@id/indicator_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="@android:color/black" android:shadowDx="1.0" android:shadowDy="1.0" android:shadowRadius="1.0" android:layout_below="@id/indicator_icon" android:layout_centerHorizontal="true" />
+</com.arcsoft.camera.ui.indicator.IndicatorItem>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.arcsoft.camera.ui.BottomBar android:id="@id/bottom_bar" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_bar_height" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="bottom" android:id="@id/layout_capture" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/video_label_text_size" android:textColor="#ffffffff" android:id="@id/quick_motion_label" android:visibility="invisible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/video_label_margin_right_port" android:layout_alignParentEnd="true" />
+        <RelativeLayout android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/bottom_bar_margin_record" android:layout_toEndOf="@id/snapshot_button">
+            <ImageView android:id="@id/record_button" android:clickable="true" android:layout_width="@dimen/topbar_icon_size" android:layout_height="@dimen/topbar_icon_size" android:src="@drawable/btn_preview_record" android:layout_centerInParent="true" android:contentDescription="@string/accessibility_mode_button" />
+            <TextView android:textSize="@dimen/video_label_text_size" android:textStyle="bold" android:textColor="#fffe5f67" android:id="@id/recording_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/back_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_cam_close_app" android:layout_centerVertical="true" android:contentDescription="@string/cam_beauty_portrait_back_txt" android:layout_marginStart="@dimen/bottom_bar_margin_gallery" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/snapshot_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:contentDescription="@string/cam_beauty_portrait_shutter_button_txt" />
+        <ImageView android:id="@id/timer_cancle_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_cam_timer_cancle" android:layout_centerInParent="true" android:contentDescription="@string/cam_beauty_portrait_self_timer_stop_button_txt" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/bottom_bar_margin_gallery" android:layout_alignParentEnd="true">
+            <com.arcsoft.camera.ui.GalleryThumbnail android:id="@id/gallery_button" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/cam_beauty_portrait_recent_photo_txt" />
+        </RelativeLayout>
+    </RelativeLayout>
+</com.arcsoft.camera.ui.BottomBar>
